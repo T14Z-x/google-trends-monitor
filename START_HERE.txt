@@ -1,0 +1,2 @@
+Open this folder in VS Code. Read README.md first, then PROMPTS.md.
+Do not install the trigger until manual feed tests succeed.

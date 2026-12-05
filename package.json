@@ -1,0 +1,16 @@
+{
+  "name": "google-trends-monitor",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Google Apps Script starter for a Google Trends monitoring spreadsheet",
+  "scripts": {
+    "test": "node --test",
+    "push": "clasp push",
+    "pull": "clasp pull",
+    "open": "clasp open-script",
+    "deploy": "clasp deploy"
+  },
+  "devDependencies": {
+    "@google/clasp": "^3.0.0"
+  }
+}
