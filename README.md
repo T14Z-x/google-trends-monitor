@@ -31,6 +31,7 @@ Before making code changes, read:
 - `AGENTS.md` — persistent rules for coding assistants.
 - `INSTRUCTIONS.md` — developer workflow and safe deployment sequence.
 - `docs/ARCHITECTURE.md` — component boundaries and data flow.
+- `docs/PROJECT_GUIDE.md` — how the collector works and what each spreadsheet tab and field means.
 - `docs/DATA_DICTIONARY.md` — spreadsheet fields and timestamp semantics.
 - `docs/DATA_SOURCE.md` — RSS assumptions and validation requirements.
 - `docs/TESTING.md` — verification scenarios.
