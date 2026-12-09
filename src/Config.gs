@@ -17,6 +17,12 @@ const APP_CONFIG = Object.freeze({
     EVENTS: 'Trend Events',
     LOGS: 'Fetch Logs'
   },
+  COUNTRY_SHEETS: {
+    US: 'USA',
+    GB: 'UK',
+    CA: 'Canada',
+    AU: 'Australia'
+  },
   HEADERS: {
     'Current Trends': [
       'trend_id', 'country_code', 'country', 'topic', 'normalized_topic',
@@ -46,6 +52,22 @@ const APP_CONFIG = Object.freeze({
     'Active Trends': [
       'Country', 'Topic', 'Traffic', 'First Detected', 'Last Detected',
       'Status', 'Source URL'
+    ],
+    'USA': [
+      'Topic', 'Traffic', 'First Detected', 'Last Detected',
+      'Trend Age', 'Status', 'Source URL'
+    ],
+    'UK': [
+      'Topic', 'Traffic', 'First Detected', 'Last Detected',
+      'Trend Age', 'Status', 'Source URL'
+    ],
+    'Canada': [
+      'Topic', 'Traffic', 'First Detected', 'Last Detected',
+      'Trend Age', 'Status', 'Source URL'
+    ],
+    'Australia': [
+      'Topic', 'Traffic', 'First Detected', 'Last Detected',
+      'Trend Age', 'Status', 'Source URL'
     ]
   }
 });

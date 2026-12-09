@@ -164,10 +164,11 @@ The setup function creates:
 1. `Dashboard` — placeholder for summary and filters
 2. `New Trends` — topics first detected within the selected window
 3. `Active Trends` — topics present in the latest successful feed
-4. `Current Trends` — latest known state, one row per country/topic
-5. `Trend History` — append-only observations
-6. `Trend Events` — episodes and disappearance tracking
-7. `Fetch Logs` — per-country collection status
+4. `USA`, `UK`, `Canada`, `Australia` — per-country active trend tabs sorted by most recent detection
+5. `Current Trends` — latest known state, one row per country/topic
+6. `Trend History` — append-only observations
+7. `Trend Events` — episodes and disappearance tracking
+8. `Fetch Logs` — per-country collection status
 
 ## Classification semantics
 
